@@ -2,7 +2,7 @@
 
 **AI tools · Developer automation · Open-source maintenance**
 
-## Selected upstream contributions
+## Selected Projects
 
 These changes have been merged into their upstream projects.
 
