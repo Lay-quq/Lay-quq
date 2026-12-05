@@ -2,14 +2,6 @@
 
 **AI tools · Developer automation · Open-source maintenance**
 
-## Selected projects
-
-| Project | What it does |
-| --- | --- |
-| [CouncilForge](https://github.com/Lay-quq/councilforge/blob/main/README.en.md) | A self-hosted prototype for structured multi-agent deliberation, sealed voting, and reports that trace conclusions back to evidence. Built with FastAPI and Next.js. |
-| [Launch Security Checklist](https://github.com/Lay-quq/vibe-coding-launch-security-checklist) | An interactive checklist and machine-readable JSON for reviewing AI-built MVPs before launch. Covers authentication, permissions, payments, AI risks, and operational readiness. [Try the checklist](https://lay-quq.github.io/vibe-coding-launch-security-checklist/). |
-| [Codex Auto Runner](https://github.com/Lay-quq/codex-auto-runner/blob/main/README.en.md) | An unofficial local companion for resuming existing Codex tasks after quota recovery, with task state tracking and a React dashboard. Built for Windows. |
-
 ## Selected upstream contributions
 
 These changes have been merged into their upstream projects.
