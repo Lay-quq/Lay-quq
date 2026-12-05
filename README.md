@@ -2,8 +2,6 @@
 
 **AI tools · Developer automation · Open-source maintenance**
 
-I build practical tools with Python and TypeScript, from AI applications to local workflow automation. I maintain [AlaSQL](https://github.com/AlaSQL/alasql) and contribute compatibility fixes and regression tests to developer-facing open source.
-
 ## Selected projects
 
 | Project | What it does |
