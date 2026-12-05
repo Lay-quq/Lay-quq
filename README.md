@@ -4,7 +4,7 @@
 
 ## Selected Projects
 
-| Project | Contribution |
+| Project | My Role |
 | --- | --- |
 | [AlaSQL](https://github.com/AlaSQL/alasql/pull/2601) | Added double-quoted identifiers in `CREATE TABLE` and regression tests for SQLite compatibility. |
 | [MCPHub](https://github.com/samanhappy/mcphub) | Fixed [embedding token truncation](https://github.com/samanhappy/mcphub/pull/1350) and [typed array parameters in tool forms](https://github.com/samanhappy/mcphub/pull/1347). |
