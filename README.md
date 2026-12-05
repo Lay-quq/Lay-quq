@@ -4,8 +4,6 @@
 
 ## Selected Projects
 
-These changes have been merged into their upstream projects.
-
 | Project | Contribution |
 | --- | --- |
 | [AlaSQL](https://github.com/AlaSQL/alasql/pull/2601) | Added double-quoted identifiers in `CREATE TABLE` and regression tests for SQLite compatibility. |
